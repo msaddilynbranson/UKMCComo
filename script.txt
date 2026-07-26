@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Office Design</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .ep-product-container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .ep-responsive-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Paste your hotspot code here -->
+
+    <div class="ep-product-container" id="product1" data-theme="transparent">
+      <img src="https://cdn.expertpal.io/hotspots/img/q9os4mojvkk6.png" class="ep-responsive-image" alt="" />
+    </div>
+
+    <script type="application/json" class="ep-hotspots-data">
+    <{"product1": [ { "id": "ddkgp4", "left": 48.5468389214358, "top": 13.361513912994793, "name": "Kansas City Skyline Photo", "description": "Included to represent the connection between the program's central campus located and Kansas City. Black and White Image Horizontal, Mid/Large sized, Framed (Black)" }, { "id": "j8x37i", "left": 59.90496727286606, "top": 15.69061082806114, "name": "Kasey Kangaroo Photo", "description": "Print of the original Kasey Kangaroo drawn by Walt Disney. Kasey Kangaroo incorporates some UMKC school pride! Black and Beige Small/Mid Sized, Framed (black)" }, { "id": "6z7rbh", "left": 32.547754899528655, "top": 33.24841834163821, "name": "Columbia Map Print", "description": "Represents the distant campus: UMKC PA Program, Columbia. Black and White Small/Mid Sized, Framed (Black) Print Link: https://www.etsy.com/listing/969328681/columbia-map-print-p" }, { "id": "gl6kwe", "left": 56.60744613857985, "top": 38.2649347740888, "name": "Mizzou Columns Print", "description": "Represents the distant campus the office/program is located at. Black and White Large, Framed (Black)" }, { "id": "y1jktr", "left": 25.342060569051387, "top": 45.43138682044678, "name": "Blue Canvas", "description": "Blue canvases ad to the color scheme and are highly textured, but less complex than the framed prints and images" }, { "id": "0fiwuy", "left": 78.46878995477357, "top": 83.41358266614411, "name": "Potted plant", "description": "Small plant in a pot on the center table." }, { "id": "ob2yj6", "left": 49.03536057095968, "top": 69.25983987458709, "name": "Office Furniture", "description": "The tables and chairs are already set up i the office. They provide flexible space for visiting faculty and staff." }, { "id": "OS76U8", "left": 67.72131366524818, "top": 55.10609708303007, "name": "Columbia Map Print", "description": "Represents the distant campus: UMKC PA Program, Columbia. Black and White Small/Mid Sized, Framed (Black) Print Link: https://www.etsy.com/listing/969328681/columbia-map-print-p" }, { "id": "M-vGMY", "left": 94.71213480144266, "top": 39.339902581042494, "name": "Floor Lamp", "description": "A lighting alternative to the overhead lights. The lighting is warmer toned to make the space feel cozy and habitable." } ], "settings": { "showAttribution": true, "attributionAlign": "right", "version": "v1" } }>
+    </script>
+
+    <script async src="https://cdn.expertpal.io/hotspots/js/hotspots.v1.1779459199.min.js"></script>
+
+</body>
+</html>
